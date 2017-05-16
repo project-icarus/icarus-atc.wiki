@@ -1,5 +1,3 @@
-# Controlling Airplanes
-
 ## Types of Airplanes
 
 You will find three types of airplanes on the map screen: 
