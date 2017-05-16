@@ -2,7 +2,11 @@
 
 ## Types of Airplanes
 
-You will find three types of airplanes on the map screen: arrivals, departures, and flyovers. Arrivals need to land safely on one of the runways at Icarus Airport (it doesn't matter which runway). Departures start in a queue, and need to take off from a runway at Icarus (again, it doesn't matter which) and be routed to their destination. Flyovers simply appear on the edge of the screen and need to be routed to their destination.
+You will find three types of airplanes on the map screen: 
+
+* __Arrivals__ need to land safely on one of the runways at Icarus Airport (it doesn't matter which runway)
+* __Departures__ start in a queue, and need to take off from a runway at Icarus (again, it doesn't matter which) and be routed to their destination
+* __Flyovers__ simply appear on the edge of the screen and need to be routed to their destination.
 
 To give a command to an airplane, tap the airplane. Four buttons will appear on the left side of the screen.
 
