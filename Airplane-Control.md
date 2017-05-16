@@ -13,5 +13,7 @@ To give a command to an airplane, tap the airplane. Four buttons will appear on 
 ## Heading
 
 To instruct an airplane to turn to a specific heading (e.g. 59 degrees), press the heading selection button:
-![](https://github.com/project-icarus/icarus-atc/blob/master/android/assets/buttons/heading_button.png)
+
+![](https://github.com/project-icarus/icarus-atc/blob/master/android/assets/buttons/heading_button.png =100x100)
+
 A selection wheel will appear. Drag your finger around the wheel until the status bar displays the desired angle. Once you lift your finger, the airplane will begin to turn to that heading.
